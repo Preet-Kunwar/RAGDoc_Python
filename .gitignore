@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Frontend (Node / React / Vite)
+node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+npm-debug.log*
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
