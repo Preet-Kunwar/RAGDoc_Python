@@ -26,7 +26,7 @@
     <a href="#-architecture--workflows">📐 Blueprints</a> •
     <a href="#-tech-stack--technologies-used">🛠️ Tech Stack</a> •
     <a href="#-core-features-summary">🚀 Core Features</a> •
-    <a href="#%EF%B8%8F-cloud-deployment">☁️ Deployment</a> •
+    <a href="#%EF%B8%8F-cloud-deployment">☁️ Deployment</a> 
   </sub>
 
 </div>
